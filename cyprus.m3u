@@ -15,3 +15,5 @@ https://web.onair-radio.eu/groovytv/groovytv/chunklist_w1859804103.m3u8
 https://tv.mediacp.eu:8081/cinemaclassics/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="PANIK" group-title="Live TV" tvg-logo="https://raw.githubusercontent.com/howling50/othertv/refs/heads/main/img/KTtobgv.png",PANIK
 https://livetv.streams.ovh:1936/paniktv/paniktv/playlist.m3u8
+#EXTINF:-1 tvg-id="VerginaTVCyprus.cy" tvg-name="VERGINA" group-title="Live TV" tvg-logo="https://raw.githubusercontent.com/howling50/othertv/refs/heads/main/img/verg.jpg",VERGINA TV
+https://verginanews.gr:8443/hls_live/stream2.m3u8
