@@ -9,11 +9,11 @@ https://l1.cloudskep.com/omegatv/omcy/playlist.m3u8
 https://l2.cloudskep.com/ant1cm2/abr/playlist.m3u8
 #EXTINF:-1 tvg-id="Sigma.cy" tvg-name="SIGMA" group-title="Live TV" tvg-logo="https://raw.githubusercontent.com/howling50/othertv/refs/heads/main/img/WAvcP69.jpeg",SIGMA
 https://ottstream4.primetel.com.cy/streaming-web/SigmaLive/playlist_2000.m3u8
+#EXTINF:-1 tvg-id="VerginaTVCyprus.cy" tvg-name="VERGINA" group-title="Live TV" tvg-logo="https://raw.githubusercontent.com/howling50/othertv/refs/heads/main/img/verg.jpg",VERGINA TV
+https://verginanews.gr:8443/hls_live/stream2.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="GROOVY" group-title="Live TV" tvg-logo="https://raw.githubusercontent.com/howling50/othertv/refs/heads/main/img/K6Glpip.png",GROOVY
 https://web.onair-radio.eu/groovytv/groovytv/chunklist_w1859804103.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CLASSIC" group-title="Live TV" tvg-logo="https://raw.githubusercontent.com/howling50/othertv/refs/heads/main/img/STyrob9.jpeg",CLASSIC
 https://tv.mediacp.eu:8081/cinemaclassics/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="PANIK" group-title="Live TV" tvg-logo="https://raw.githubusercontent.com/howling50/othertv/refs/heads/main/img/KTtobgv.png",PANIK
 https://livetv.streams.ovh:1936/paniktv/paniktv/playlist.m3u8
-#EXTINF:-1 tvg-id="VerginaTVCyprus.cy" tvg-name="VERGINA" group-title="Live TV" tvg-logo="https://raw.githubusercontent.com/howling50/othertv/refs/heads/main/img/verg.jpg",VERGINA TV
-https://verginanews.gr:8443/hls_live/stream2.m3u8
