@@ -1,41 +1,41 @@
 #EXTM3U
-#EXTINF:-1 group-title="Cyprus Radio", Proto Live (RIK 1)
+#EXTINF:-1 group-title="Cyprus Radio", Proto Live
 http://r1.cloudskep.com/cybcr/cybc1/icecast.audio
-#EXTINF:-1 group-title="Cyprus Radio", Trito Live (RIK 3)
+#EXTINF:-1 group-title="Cyprus Radio", Trito Live
 http://r1.cloudskep.com/cybcr/cybc3/icecast.audio
-#EXTINF:-1 group-title="Cyprus Radio", Diesi Cyprus
+#EXTINF:-1 group-title="Cyprus Radio", Diesi
 http://r1.cloudskep.com/radio/diesi/icecast.audio
-#EXTINF:-1 group-title="Cyprus Radio", Mix FM Cyprus (Pop/Dance)
+#EXTINF:-1 group-title="Cyprus Radio", Mix FM1
 https://strm.mixlive.eu/mixfm/index.m3u8
-#EXTINF:-1 group-title="Cyprus Radio", Mix FM Cyprus (Greek)
+#EXTINF:-1 group-title="Cyprus Radio", Mix FM2
 https://stream.radiojar.com/1nu68206schvv
-#EXTINF:-1 group-title="Cyprus Radio", Deejay 93.5
+#EXTINF:-1 group-title="Cyprus Radio", Deejay
 https://live3.istoikona.net/proxy/radiodeejay/stream
-#EXTINF:-1 group-title="Cyprus Radio", Choice FM 104.3
+#EXTINF:-1 group-title="Cyprus Radio", ChoiceFM
 https://live3.istoikona.net:18364/stream
-#EXTINF:-1 group-title="Cyprus Radio", Dromos FM
+#EXTINF:-1 group-title="Cyprus Radio", DromosFM
 https://dromoscyprus.live24.gr/dromoscyprus
-#EXTINF:-1 group-title="Cyprus Radio", ANT1 Radio
+#EXTINF:-1 group-title="Cyprus Radio", ANT1
 https://n09a-eu.rcs.revma.com/f4xvg13btc9uv
 #EXTINF:-1 group-title="Cyprus Radio", Zenith
 https://live3.istoikona.net:9836/stream
-#EXTINF:-1 group-title="Cyprus Radio", Astra 92.8
+#EXTINF:-1 group-title="Cyprus Radio", Astra
 https://securestreams2.autopo.st:1106/stream
-#EXTINF:-1 group-title="Cyprus Radio", Love 105.7
+#EXTINF:-1 group-title="Cyprus Radio", Love
 https://live3.istoikona.net:18948/stream
 #EXTINF:-1 group-title="Cyprus Radio", BitRecord
 https://c10.radioboss.fm:18095/stream
-#EXTINF:-1 group-title="Cyprus Radio", Klik FM
+#EXTINF:-1 group-title="Cyprus Radio", KlikFM
 http://eco.onestreaming.com:8310/;
 #EXTINF:-1 group-title="Cyprus Radio", Mix4.me
 https://s9.webradio-hosting.com/proxy/mix4me/stream
 #EXTINF:-1 group-title="Cyprus Radio", NJOY
 https://stream.radiojar.com/mg7kftnzka3vv
-#EXTINF:-1 group-title="Cyprus Radio", VIVA FM
+#EXTINF:-1 group-title="Cyprus Radio", VIVAFM
 https://stream1.themediasite.co.uk/8060/stream
-#EXTINF:-1 group-title="Cyprus Radio", Radio Sfera
+#EXTINF:-1 group-title="Cyprus Radio", Sfera
 https://securestreams3.autopo.st:1417/sfera
-#EXTINF:-1 group-title="Cyprus Radio", Rock FM
+#EXTINF:-1 group-title="Cyprus Radio", RockFM
 https://live3.istoikona.net/proxy/rockfm/stream
-#EXTINF:-1 group-title="Cyprus Radio", Super FM
+#EXTINF:-1 group-title="Cyprus Radio", Super M
 https://live3.istoikona.net:18826/stream
