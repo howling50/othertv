@@ -1,6 +1,6 @@
 #EXTM3U url-tvg="https://ext.greektv.app/epg/epg.xml.gz"
 #EXTINF:-1 tvg-id="RIK1.cy" tvg-name="RIK 1" group-title="Live TV" tvg-logo="https://raw.githubusercontent.com/howling50/othertv/refs/heads/main/img/ujQHWGy.png",RIK 1
-https://l3.cloudskep.com/cybcsat/abr/playlist.m3u8
+https://l6.cloudskep.com/rikct/rikhd/playlist.m3u8
 #EXTINF:-1 tvg-id="RIK2.cy" tvg-name="RIK 2" group-title="Live TV" tvg-logo="https://raw.githubusercontent.com/howling50/othertv/refs/heads/main/img/N0xRbkA.jpeg",RIK 2
 https://l6.cloudskep.com/rikct/rik2/playlist.m3u8
 #EXTINF:-1 tvg-id="Omega.cy" tvg-name="OMEGA" group-title="Live TV" tvg-logo="https://raw.githubusercontent.com/howling50/othertv/refs/heads/main/img/Np7xLfk.png",OMEGA
@@ -11,9 +11,29 @@ https://l2.cloudskep.com/ant1cm2/abr/playlist.m3u8
 https://ottstream4.primetel.com.cy/streaming-web/SigmaLive/playlist_2000.m3u8
 #EXTINF:-1 tvg-id="berginacy" tvg-name="VERGINA" group-title="Live TV" tvg-logo="https://raw.githubusercontent.com/howling50/othertv/refs/heads/main/img/verg.jpg",VERGINA TV
 https://verginanews.gr:8443/hls_live/stream2.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="FAROS TV" group-title="Live TV" tvg-logo="https://raw.githubusercontent.com/howling50/othertv/refs/heads/main/img/v0mW64M.png",FAROS TV
+https://s1.cystream.net/live/faros1/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="FAROS TV2" group-title="Live TV" tvg-logo="https://raw.githubusercontent.com/howling50/othertv/refs/heads/main/img/v0mW64M.png",FAROS TV2
+https://s1.cystream.net/live/faros2/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="GROOVY" group-title="Live TV" tvg-logo="https://raw.githubusercontent.com/howling50/othertv/refs/heads/main/img/K6Glpip.png",GROOVY
-https://web.onair-radio.eu/groovytv/groovytv/chunklist_w1859804103.m3u8
+https://web.onair-radio.eu/groovytv/groovytv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CLASSIC" group-title="Live TV" tvg-logo="https://raw.githubusercontent.com/howling50/othertv/refs/heads/main/img/STyrob9.jpeg",CLASSIC
 https://tv.mediacp.eu:8081/cinemaclassics/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="PANIK" group-title="Live TV" tvg-logo="https://raw.githubusercontent.com/howling50/othertv/refs/heads/main/img/KTtobgv.png",PANIK
+#EXTINF:-1 tvg-id="star" tvg-name="STAR GREECE" group-title="Live TV" tvg-logo="https://raw.githubusercontent.com/howling50/othertv/refs/heads/main/img/AazwSEQ.png",STAR GREECE
+https://livestar.siliconweb.com/starvod/star_int/star_int.m3u8
+#EXTINF:-1 tvg-id="ant1" tvg-name="ANT1 GREECE" group-title="Live TV" tvg-logo="https://raw.githubusercontent.com/howling50/othertv/refs/heads/main/img/V1w22Or.png",ANT1 GREECE
+https://mcdn.antennaplus.gr/live/media0/Ant1/HLS/Ant1.m3u8
+#EXTINF:-1 tvg-id="Ant1 Comedy" tvg-name="ANT1 COMEDY" group-title="Live TV" tvg-logo="https://raw.githubusercontent.com/howling50/othertv/refs/heads/main/img/V1byeFi.png",ANT1 COMEDY
+https://mcdn.antennaplus.gr/live/media0/Comedy/HLS/Comedy.m3u8
+#EXTINF:-1 tvg-id="Ant1 Drama" tvg-name="ANT1 DRAMA" group-title="Live TV" tvg-logo="https://raw.githubusercontent.com/howling50/othertv/refs/heads/main/img/5QDNhXo.png",ANT1 DRAMA
+https://mcdn.antennaplus.gr/live/media0/Drama/HLS/Drama.m3u8
+#EXTINF:-1 tvg-id="alpha" tvg-name="ALPHA GREECE" group-title="Live TV" tvg-logo="https://raw.githubusercontent.com/howling50/othertv/refs/heads/main/img/utv0rWj.png",ALPHA GREECE
+https://alphatvlive2.siliconweb.com/alphatvlive/live_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="skai" tvg-name="SKAI GREECE" group-title="Live TV" tvg-logo="https://raw.githubusercontent.com/howling50/othertv/refs/heads/main/img/BXmta4G.png",SKAI GREECE
+https://skai-live.siliconweb.com/media/cambria4/index.m3u8
+#EXTINF:-1 tvg-id="meganews" tvg-name="MEGA GREECE" group-title="Live TV" tvg-logo="https://raw.githubusercontent.com/howling50/othertv/refs/heads/main/img/mega.jpg",MEGA GREECE
+https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8
+#EXTINF:-1 tvg-id="open" tvg-name="OPEN BEYOND" group-title="Live TV" tvg-logo="https://raw.githubusercontent.com/howling50/othertv/refs/heads/main/img/open.jpg",OPEN BEYOND
+https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8
+#EXTINF:-1 tvg-id="PanikTV" tvg-name="PANIK" group-title="Live TV" tvg-logo="https://raw.githubusercontent.com/howling50/othertv/refs/heads/main/img/KTtobgv.png",PANIK
 https://livetv.streams.ovh:1936/paniktv/paniktv/playlist.m3u8
